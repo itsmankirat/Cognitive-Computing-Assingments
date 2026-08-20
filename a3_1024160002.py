@@ -1,4 +1,4 @@
-a3_102416000import numpy as np
+import numpy as np
 import pandas as pd
 
 #1
